@@ -1,0 +1,196 @@
+html, body {
+    width: 100vw;
+    height: 100vh;
+}
+
+body {
+    margin: 0px;
+}
+
+.d-flex {
+    display: flex;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.justify-around {
+    justify-content: space-around;
+}
+
+.justify-center {
+    justify-content: center;
+}
+.menuList {
+    list-style-type: none;
+}
+
+.w-100 {
+    width: 100%;
+}
+
+.w-95 {
+    width: 95%;
+}
+
+.w-40 {
+    width: 40%;
+}
+
+.w-35 {
+    width: 35%;
+}
+
+.w-50 {
+    width: 50px;
+}
+
+.active, header nav ul li:hover {
+    background-color: #deb887;
+    color: white;
+}
+
+.p-5 {
+    padding: 5px;
+}
+
+.border-radius {
+    border-radius: 5px;
+}
+.border-radius-half {
+    border-radius: 50%;
+}
+
+.border {
+    border: 1px solid lightgray;
+}
+
+.bg-white {
+    background-color: white;
+}
+
+.bg-primary {
+    background-color: #deb887;
+}
+
+.bg-lightgray {
+    background-color: rgb(247, 241, 241);
+}
+
+.fixed {
+    position: fixed;
+    top: 0px;
+    left: 0px;
+}
+
+.welcome-section {
+    background-image: linear-gradient(0deg, rgba(0,0,0,0.3), rgba(0, 0, 0, 0.7)), url('Bg_2.jpg');
+    width: 100%;
+    height: 30em;
+    margin-top: 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.m-30 {
+    margin-right: 30px;
+}
+
+.transform-capitalize {
+    text-transform: capitalize;
+}
+
+.color-white {
+    color: white;
+}
+
+.font-50 {
+    font-size: 50px;
+}
+.font-11 {
+    font-size: 11px;
+}
+.text-center {
+    text-align: center;
+}
+
+.reservation {
+    text-decoration: none;
+    text-transform: uppercase;
+    border: 2px solid #deb887;
+    padding: 8px 32px 8px 32px;
+    color: white;
+}
+
+.reservation:hover, .hover:hover {
+    background-color: #deb887;
+}
+
+.img-shadow {
+    box-shadow: -8px -8px #deb887;
+}
+
+.line-height {
+    line-height: 32px;
+}
+
+.color-beidge {
+    color: #deb887;
+}
+
+.background-section {
+    margin-top: 16px;
+    background-image: linear-gradient(0deg, rgba(0,0,0,0.3), rgba(0,0,0,0.7)), url('Bg_5.jpg');
+    width: 100%;
+    height: 10em;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 24px;
+    text-align: center;
+}
+
+.author {
+    align-self: flex-end;
+    margin-right: 24%;
+}
+
+.special-menu {
+    text-align: center;
+}
+
+.margin-auto {
+    margin: auto;
+}
+
+.box {
+    width: 250px;
+    height: 150px;
+    border: 1px solid black;
+    margin: 24px;
+}
+
+.transform {
+    transition: linear 0.5s transform;
+}
+
+.transform:hover {
+    transform: scale(1.1);
+}
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+.outline {
+    outline: 1px solid rgb(247, 241, 241);
+    outline-offset: 5px;
+}
